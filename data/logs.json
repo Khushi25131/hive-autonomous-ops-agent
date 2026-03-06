@@ -1,0 +1,14 @@
+[
+  {
+    "event": "email_campaign",
+    "metric": "open_rate",
+    "value": 12,
+    "expected": 40
+  },
+  {
+    "event": "payment_processing",
+    "metric": "failure_rate",
+    "value": 18,
+    "expected": 5
+  }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "event": "email_campaign",
+    "action": "Applied fix for External API failure",
+    "success": false,
+    "confidence": 0.5
+  },
+  {
+    "event": "email_campaign",
+    "action": "Applied fix for Configuration error",
+    "success": true,
+    "confidence": 0.5
+  },
+  {
+    "event": "email_campaign",
+    "action": "Applied fix for User behavior shift",
+    "success": false,
+    "confidence": 0.95
+  },
+  {
+    "event": "email_campaign",
+    "action": "Applied fix for External API failure",
+    "success": false,
+    "confidence": 0.82
+  },
+  {
+    "event": "email_campaign",
+    "action": "Applied fix for External API failure",
+    "success": false,
+    "confidence": 0.95
+  }
+]
